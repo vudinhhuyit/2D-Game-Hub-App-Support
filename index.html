@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+  [hidden] { display: none !important; }
   :root {
     color-scheme: dark;
     --bg: #141117;
@@ -208,7 +209,7 @@
       <span>2D Game Hub</span>
     </a>
     <div class="nav-links">
-      <a href="#games" data-i18n="nav_games">Games</a>
+      <a href="#games" hidden data-i18n="nav_games">Games</a>
       <a href="#about" data-i18n="nav_about">About</a>
       <a href="#support" data-i18n="nav_support">Support</a>
       <a href="#privacy" data-i18n="nav_privacy">Privacy Policy</a>
@@ -238,7 +239,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
           <span data-i18n="get_app">Download on the App Store</span>
         </a>
-        <a class="btn" href="#games" data-i18n="nav_games">Games</a>
+        <a class="btn" href="#games" hidden data-i18n="nav_games">Games</a>
         <a class="btn" href="#support" data-i18n="nav_support">Support</a>
       </div>
       <a class="hero-qr" href="https://apps.apple.com/app/id6831881081" aria-label="App Store: 2D Game Hub">
@@ -255,7 +256,7 @@
 </header>
 
 <main>
-  <section id="games">
+  <section id="games" hidden>
     <div class="wrap">
       <h2 data-i18n="games_h">Our Games</h2>
       <div class="grid">

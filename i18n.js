@@ -22,7 +22,7 @@
       g_sugar: "Vẽ đường để dẫn đường vào cốc",
       g_sheep: "Đưa ba chú cừu về nhà",
       about_h: "Giới thiệu",
-      about_p1: "<strong>Trung tâm Game 2D</strong> là nơi tập hợp các trò chơi 2D kinh điển dành cho iPhone và iPad. Chọn game yêu thích và chơi mọi lúc, kể cả khi không có mạng.",
+      about_p1: "<strong>{brand}</strong> tập hợp các trò chơi 2D kinh điển dành cho iPhone và iPad. Chọn game yêu thích và chơi mọi lúc, kể cả khi không có mạng.",
       about_h3: "Bạn nhận được gì",
       about_li1: "Game dễ chơi, mỗi lượt chơi ngắn",
       about_li2: "Đồ hoạ pixel và vẽ tay nhiều màu sắc",
@@ -83,7 +83,7 @@
       g_sugar: "画线引导砂糖落入杯中",
       g_sheep: "带三只小羊回家",
       about_h: "介绍",
-      about_p1: "<strong>2D游戏中心</strong> 汇集了适用于 iPhone 和 iPad 的经典 2D 游戏。选择喜欢的游戏，无需联网即可畅玩。",
+      about_p1: "<strong>{brand}</strong> 汇集了适用于 iPhone 和 iPad 的经典 2D 游戏。选择喜欢的游戏，无需联网即可畅玩。",
       about_h3: "你将获得",
       about_li1: "简单易上手、适合短时间游玩的游戏",
       about_li2: "色彩缤纷的像素与手绘画面",
@@ -144,7 +144,7 @@
       g_sugar: "線を描いて砂糖をカップへ",
       g_sheep: "3匹の羊を家に帰そう",
       about_h: "紹介",
-      about_p1: "<strong>2Dゲームハブ</strong> は、iPhone と iPad で楽しめるクラシックな 2D ゲームのコレクションです。好きなゲームを選んで、オフラインでもプレイできます。",
+      about_p1: "<strong>{brand}</strong> は、iPhone と iPad で楽しめるクラシックな 2D ゲームのコレクションです。好きなゲームを選んで、オフラインでもプレイできます。",
       about_h3: "特長",
       about_li1: "短い時間で遊べる、簡単でわかりやすいゲーム",
       about_li2: "カラフルなピクセルアートと手描きグラフィック",
@@ -205,7 +205,7 @@
       g_sugar: "선을 그려 설탕을 컵에 담자",
       g_sheep: "양 세 마리를 집으로 데려가자",
       about_h: "소개",
-      about_p1: "<strong>2D 게임 허브</strong>는 iPhone과 iPad에서 즐길 수 있는 클래식 2D 게임 모음입니다. 원하는 게임을 선택해 오프라인에서도 플레이하세요.",
+      about_p1: "<strong>{brand}</strong>는 iPhone과 iPad에서 즐길 수 있는 클래식 2D 게임 모음입니다. 원하는 게임을 선택해 오프라인에서도 플레이하세요.",
       about_h3: "특징",
       about_li1: "짧게 즐기기 좋은 쉽고 간단한 게임",
       about_li2: "알록달록한 픽셀 및 손그림 아트",
@@ -266,7 +266,7 @@
       g_sugar: "Dibuja líneas para llenar los vasos de azúcar",
       g_sheep: "Lleva a tres ovejas a casa",
       about_h: "Acerca de",
-      about_p1: "<strong>Centro de juegos 2D</strong> reúne juegos 2D clásicos para iPhone y iPad. Elige tu juego y disfruta incluso sin conexión.",
+      about_p1: "<strong>{brand}</strong> reúne juegos 2D clásicos para iPhone y iPad. Elige tu juego y disfruta incluso sin conexión.",
       about_h3: "Lo que ofrecemos",
       about_li1: "Juegos rápidos y fáciles de aprender para partidas cortas",
       about_li2: "Arte pixelado y dibujado a mano lleno de color",
@@ -327,7 +327,7 @@
       g_sugar: "Desenhe linhas para encher os copos de açúcar",
       g_sheep: "Leve três ovelhas para casa",
       about_h: "Sobre",
-      about_p1: "<strong>Central de jogos 2D</strong> reúne jogos 2D clássicos para iPhone e iPad. Escolha um jogo e divirta-se mesmo sem conexão.",
+      about_p1: "<strong>{brand}</strong> reúne jogos 2D clássicos para iPhone e iPad. Escolha um jogo e divirta-se mesmo sem conexão.",
       about_h3: "O que você encontra",
       about_li1: "Jogos rápidos e fáceis de aprender, para partidas curtas",
       about_li2: "Arte em pixel e desenhada à mão, cheia de cor",
@@ -388,7 +388,7 @@
       g_sugar: "Рисуй линии и наполняй стаканы сахаром",
       g_sheep: "Проведи трёх овец домой",
       about_h: "Об играх",
-      about_p1: "<strong>Центр 2D-игр</strong> объединяет классические 2D-игры для iPhone и iPad. Выберите игру и наслаждайтесь ею даже без подключения к интернету.",
+      about_p1: "<strong>{brand}</strong> объединяет классические 2D-игры для iPhone и iPad. Выберите игру и наслаждайтесь ею даже без подключения к интернету.",
       about_h3: "Что вас ждёт",
       about_li1: "Быстрые и простые игры для коротких сессий",
       about_li2: "Яркая пиксельная и рисованная графика",
@@ -457,7 +457,7 @@
       var h = el.hasAttribute("data-i18n-html");
       var k = el.getAttribute(h ? "data-i18n-html" : "data-i18n");
       var v = d[k] != null ? d[k] : EN[k];
-      if (h) el.innerHTML = v.replace("{mail}", MAIL); else el.textContent = v;
+      if (h) el.innerHTML = v.replace("{mail}", MAIL).replace("{brand}", d.brand_name || EN.brand_name); else el.textContent = v;
     });
     select.value = lang;
   }

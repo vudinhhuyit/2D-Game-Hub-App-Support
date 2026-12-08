@@ -3,8 +3,11 @@
   var MAIL = '<a href="mailto:vudinhhuyit@gmail.com?subject=2D%20Game%20Hub%20Support">vudinhhuyit@gmail.com</a>';
   var T = {
     vi: {
-      title: "2D Game Hub – Trò chơi, Hỗ trợ & Quyền riêng tư",
-      tagline: "Game 2D nhỏ, vui to",
+      title: "Trung tâm Game 2D – Trò chơi, Hỗ trợ & Quyền riêng tư",
+      tagline: "Game 2D kinh điển, chơi offline",
+      brand_name: "Trung tâm Game 2D",
+      footer_brand: "© 2026 Trung tâm Game 2D",
+      description: "Trung tâm Game 2D tập hợp các trò chơi 2D kinh điển trong một ứng dụng. Chọn trò chơi và trải nghiệm offline trên iPhone và iPad.",
       get_app: "Tải trên App Store",
       scan_qr: "Quét bằng camera iPhone để tải về",
       nav_games: "Trò chơi",
@@ -19,7 +22,7 @@
       g_sugar: "Vẽ đường để dẫn đường vào cốc",
       g_sheep: "Đưa ba chú cừu về nhà",
       about_h: "Giới thiệu",
-      about_p1: "<strong>2D Game Hub</strong> là nơi tập hợp các game 2D nhỏ gọn, làm thủ công cho iPhone và iPad: platformer, giải đố, game vật lý và nhiều hơn nữa.",
+      about_p1: "<strong>Trung tâm Game 2D</strong> là nơi tập hợp các trò chơi 2D kinh điển dành cho iPhone và iPad. Chọn game yêu thích và chơi mọi lúc, kể cả khi không có mạng.",
       about_h3: "Bạn nhận được gì",
       about_li1: "Game dễ chơi, mỗi lượt chơi ngắn",
       about_li2: "Đồ hoạ pixel và vẽ tay nhiều màu sắc",
@@ -61,8 +64,11 @@
       priv_contact_h: "Liên hệ"
     },
     zh: {
-      title: "2D Game Hub – 游戏、支持与隐私",
-      tagline: "小小2D游戏，大大乐趣",
+      title: "2D游戏中心 – 游戏、支持与隐私",
+      tagline: "经典2D游戏，离线畅玩",
+      brand_name: "2D游戏中心",
+      footer_brand: "© 2026 2D游戏中心",
+      description: "在一款应用中畅玩经典2D游戏。选择游戏，即可在 iPhone 和 iPad 上离线体验。",
       get_app: "在 App Store 下载",
       scan_qr: "用 iPhone 相机扫码下载",
       nav_games: "游戏",
@@ -77,7 +83,7 @@
       g_sugar: "画线引导砂糖落入杯中",
       g_sheep: "带三只小羊回家",
       about_h: "介绍",
-      about_p1: "<strong>2D Game Hub</strong> 汇集了不断增长的 iPhone 和 iPad 手工制作小型 2D 游戏：平台跳跃、益智、物理玩具等。",
+      about_p1: "<strong>2D游戏中心</strong> 汇集了适用于 iPhone 和 iPad 的经典 2D 游戏。选择喜欢的游戏，无需联网即可畅玩。",
       about_h3: "你将获得",
       about_li1: "简单易上手、适合短时间游玩的游戏",
       about_li2: "色彩缤纷的像素与手绘画面",
@@ -119,8 +125,11 @@
       priv_contact_h: "联系方式"
     },
     ja: {
-      title: "2D Game Hub – ゲーム、サポート、プライバシー",
-      tagline: "小さな2Dゲームで、大きな楽しみ",
+      title: "2Dゲームハブ – ゲーム、サポート、プライバシー",
+      tagline: "懐かしの2Dゲームをオフラインで楽しもう",
+      brand_name: "2Dゲームハブ",
+      footer_brand: "© 2026 2Dゲームハブ",
+      description: "クラシックな2Dゲームをひとつのアプリに。好きなゲームを選んで、iPhoneとiPadでオフラインプレイ。",
       get_app: "App Store でダウンロード",
       scan_qr: "iPhone のカメラでスキャンしてダウンロード",
       nav_games: "ゲーム",
@@ -135,7 +144,7 @@
       g_sugar: "線を描いて砂糖をカップへ",
       g_sheep: "3匹の羊を家に帰そう",
       about_h: "紹介",
-      about_p1: "<strong>2D Game Hub</strong> は、iPhone と iPad 向けの小さな手作り 2D ゲームを集めたコレクションです。アクション、パズル、物理ゲームなどが増えていきます。",
+      about_p1: "<strong>2Dゲームハブ</strong> は、iPhone と iPad で楽しめるクラシックな 2D ゲームのコレクションです。好きなゲームを選んで、オフラインでもプレイできます。",
       about_h3: "特長",
       about_li1: "短い時間で遊べる、簡単でわかりやすいゲーム",
       about_li2: "カラフルなピクセルアートと手描きグラフィック",
@@ -177,8 +186,11 @@
       priv_contact_h: "お問い合わせ"
     },
     ko: {
-      title: "2D Game Hub – 게임, 지원 및 개인정보",
-      tagline: "작은 2D 게임, 큰 즐거움",
+      title: "2D 게임 허브 – 게임, 지원 및 개인정보",
+      tagline: "클래식 2D 게임을 오프라인으로 즐기세요",
+      brand_name: "2D 게임 허브",
+      footer_brand: "© 2026 2D 게임 허브",
+      description: "클래식 2D 게임을 하나의 앱에서 즐겨보세요. iPhone과 iPad에서 오프라인 플레이를 지원합니다.",
       get_app: "App Store에서 다운로드",
       scan_qr: "iPhone 카메라로 스캔하여 다운로드",
       nav_games: "게임",
@@ -193,7 +205,7 @@
       g_sugar: "선을 그려 설탕을 컵에 담자",
       g_sheep: "양 세 마리를 집으로 데려가자",
       about_h: "소개",
-      about_p1: "<strong>2D Game Hub</strong>는 iPhone과 iPad용 작고 정성껏 만든 2D 게임 모음입니다. 플랫폼, 퍼즐, 물리 게임 등 점점 늘어나고 있어요.",
+      about_p1: "<strong>2D 게임 허브</strong>는 iPhone과 iPad에서 즐길 수 있는 클래식 2D 게임 모음입니다. 원하는 게임을 선택해 오프라인에서도 플레이하세요.",
       about_h3: "특징",
       about_li1: "짧게 즐기기 좋은 쉽고 간단한 게임",
       about_li2: "알록달록한 픽셀 및 손그림 아트",
@@ -235,8 +247,11 @@
       priv_contact_h: "문의"
     },
     es: {
-      title: "2D Game Hub – Juegos, soporte y privacidad",
-      tagline: "Pequeños juegos 2D, gran diversión",
+      title: "Centro de juegos 2D – Juegos, soporte y privacidad",
+      tagline: "Juegos 2D clásicos, para jugar sin conexión",
+      brand_name: "Centro de juegos 2D",
+      footer_brand: "© 2026 Centro de juegos 2D",
+      description: "Juegos 2D clásicos en una sola app. Elige un juego y disfrútalo sin conexión en iPhone y iPad.",
       get_app: "Descargar en el App Store",
       scan_qr: "Escanea con la cámara del iPhone para descargar",
       nav_games: "Juegos",
@@ -251,7 +266,7 @@
       g_sugar: "Dibuja líneas para llenar los vasos de azúcar",
       g_sheep: "Lleva a tres ovejas a casa",
       about_h: "Acerca de",
-      about_p1: "<strong>2D Game Hub</strong> es el hogar de una colección creciente de pequeños juegos 2D hechos a mano para iPhone y iPad: plataformas, puzles, juguetes de física y más.",
+      about_p1: "<strong>Centro de juegos 2D</strong> reúne juegos 2D clásicos para iPhone y iPad. Elige tu juego y disfruta incluso sin conexión.",
       about_h3: "Lo que ofrecemos",
       about_li1: "Juegos rápidos y fáciles de aprender para partidas cortas",
       about_li2: "Arte pixelado y dibujado a mano lleno de color",
@@ -293,8 +308,11 @@
       priv_contact_h: "Contacto"
     },
     pt: {
-      title: "2D Game Hub – Jogos, suporte e privacidade",
-      tagline: "Pequenos jogos 2D, muita diversão",
+      title: "Central de jogos 2D – Jogos, suporte e privacidade",
+      tagline: "Jogos 2D clássicos para jogar offline",
+      brand_name: "Central de jogos 2D",
+      footer_brand: "© 2026 Central de jogos 2D",
+      description: "Jogos 2D clássicos em um só app. Escolha um jogo e jogue offline no iPhone e no iPad.",
       get_app: "Baixar na App Store",
       scan_qr: "Escaneie com a câmera do iPhone para baixar",
       nav_games: "Jogos",
@@ -309,7 +327,7 @@
       g_sugar: "Desenhe linhas para encher os copos de açúcar",
       g_sheep: "Leve três ovelhas para casa",
       about_h: "Sobre",
-      about_p1: "<strong>2D Game Hub</strong> é a casa de uma coleção crescente de pequenos jogos 2D feitos à mão para iPhone e iPad: plataforma, quebra-cabeças, brinquedos de física e muito mais.",
+      about_p1: "<strong>Central de jogos 2D</strong> reúne jogos 2D clássicos para iPhone e iPad. Escolha um jogo e divirta-se mesmo sem conexão.",
       about_h3: "O que você encontra",
       about_li1: "Jogos rápidos e fáceis de aprender, para partidas curtas",
       about_li2: "Arte em pixel e desenhada à mão, cheia de cor",
@@ -351,8 +369,11 @@
       priv_contact_h: "Contato"
     },
     ru: {
-      title: "2D Game Hub – Игры, поддержка и конфиденциальность",
-      tagline: "Маленькие 2D-игры, большое веселье",
+      title: "Центр 2D-игр – Игры, поддержка и конфиденциальность",
+      tagline: "Классические 2D-игры — играйте офлайн",
+      brand_name: "Центр 2D-игр",
+      footer_brand: "© 2026 Центр 2D-игр",
+      description: "Классические 2D-игры в одном приложении. Выбирайте игру и играйте офлайн на iPhone и iPad.",
       get_app: "Загрузить в App Store",
       scan_qr: "Отсканируйте камерой iPhone, чтобы скачать",
       nav_games: "Игры",
@@ -367,7 +388,7 @@
       g_sugar: "Рисуй линии и наполняй стаканы сахаром",
       g_sheep: "Проведи трёх овец домой",
       about_h: "Об играх",
-      about_p1: "<strong>2D Game Hub</strong> — дом для растущей коллекции небольших 2D-игр ручной работы для iPhone и iPad: платформеры, головоломки, физические игрушки и многое другое.",
+      about_p1: "<strong>Центр 2D-игр</strong> объединяет классические 2D-игры для iPhone и iPad. Выберите игру и наслаждайтесь ею даже без подключения к интернету.",
       about_h3: "Что вас ждёт",
       about_li1: "Быстрые и простые игры для коротких сессий",
       about_li2: "Яркая пиксельная и рисованная графика",
@@ -415,17 +436,23 @@
   var els = Array.prototype.slice.call(document.querySelectorAll("[data-i18n],[data-i18n-html]"));
 
   // Capture English from the DOM.
-  var EN = { title: document.title };
+  var EN = { title: document.title, description: document.querySelector('meta[name="description"]').content };
   els.forEach(function (el) {
     if (el.hasAttribute("data-i18n-html")) EN[el.getAttribute("data-i18n-html")] = el.innerHTML;
     else EN[el.getAttribute("data-i18n")] = el.textContent;
   });
+  EN.brand_name = document.querySelector('[data-i18n="brand_name"]').textContent;
+  EN.footer_brand = document.querySelector('[data-i18n="footer_brand"]').textContent;
   T.en = EN;
 
   function apply(lang) {
     var d = T[lang] || EN;
     root.lang = lang;
     document.title = d.title || EN.title;
+    var description = d.description || EN.description;
+    document.querySelector('meta[name="description"]').content = description;
+    var ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogDescription) ogDescription.content = description;
     els.forEach(function (el) {
       var h = el.hasAttribute("data-i18n-html");
       var k = el.getAttribute(h ? "data-i18n-html" : "data-i18n");

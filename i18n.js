@@ -1,6 +1,6 @@
 // English lives in index.html (read from the DOM at load). The other 7 languages are below.
 (function () {
-  var MAIL = '<a href="mailto:vudinhhuyit@gmail.com?subject=2D%20Game%20Hub%20Support">vudinhhuyit@gmail.com</a>';
+  var MAIL = '<a href="mailto:vudinhhuyit@gmail.com?subject=Game%20Hub%20Support">vudinhhuyit@gmail.com</a>';
   var T = {
     vi: {
       title: "Trung tâm Game 2D – Trò chơi, Hỗ trợ & Quyền riêng tư",
